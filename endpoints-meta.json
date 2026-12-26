@@ -212,12 +212,12 @@
     },
     "15464903/CatCardClub": {
       "createdAt": "2026-12-26T10:21:07.392Z",
-      "updatedAt": "2026-12-26T10:21:07.392Z",
+      "updatedAt": "2026-12-26T10:21:18.554Z",
       "updatedBy": "self",
       "encrypt": {
-        "method": "aes-gcm",
+        "method": "xor-b64",
         "key": "CatCardClub",
-        "cipher": "dXsHM8/A2MD4t+vJSZbWx5PCifRLuZGaK/+IrCMSQ2AF6c+FWZbgoxZC4W9JNqAs7s6AUbNQPOn7SEOwwM8c35hJA1NXcE+MNq0d1GfQ/LYOGvuk8VmSn4Fq5EwSrdF6p+HzKVo="
+        "cipher": "KxUAMxJIS2wAAgcqUE16U1wDKhgdFyFPHSxOExQzQRINLQ4DbFBHUHVYTFJwTjciFTEFMQg2DjYD"
       }
     }
   }
