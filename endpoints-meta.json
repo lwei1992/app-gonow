@@ -212,7 +212,7 @@
     },
     "15464903/CatCardClub": {
       "createdAt": "2026-12-26T10:21:07.392Z",
-      "updatedAt": "2026-12-26T11:47:24.856Z",
+      "updatedAt": "2026-12-26T11:49:10.557Z",
       "updatedBy": "customer",
       "encrypt": {
         "method": "xor-b64",
